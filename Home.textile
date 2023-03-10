@@ -19,6 +19,9 @@ Integrantes do Grupo:
 ***
 
 ***
-* Descrição Resumida do contexto de negócio do Projeto:
+Descrição Resumida do contexto de negócio do Projeto:
+* Tema escolhido: Tema 3 - Alguém pede ajuda para outro alguém para consertar algo mediante pagamento e tem urgência em ser atendido.
+
+* Descrição:  
 
     
