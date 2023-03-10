@@ -19,7 +19,6 @@ Integrantes do Grupo:
 ***
 
 ***
-
-cccc
+* Descrição Resumida do contexto de negócio do Projeto:
 
     
