@@ -11,10 +11,10 @@ Integrantes do Grupo:
 
 
 * Matheus Hidalgo
-  TIA:
-  E-mail:
-  Quem é o integrante: 
-  Mini-currículo: 
+  TIA: 32155743
+  E-mail:matheushidalgofest@gmail.com
+  Quem é o integrante: 21 anos de idade, intusiasta de computação em nuvem e novas tecnologias.
+  Mini-currículo: Estudante de ciência da computação, cursando o 4 semestre. Trabalha a 2 anos na area de Infraestrutura de T.I. no Instituto Butantan e atualmente focado na arêa de redes de computadores.
 
 ***
 
