@@ -24,4 +24,12 @@ Descrição Resumida do contexto de negócio do Projeto:
 
 * Descrição:  A TecLog é uma empresa de reparo e montagem de computadores convencionais e computadores gamers. 
 
+***
+Diagrama de Classes de Domínio do Projeto:
+* https://github.com/leofraga13/TecLog/blob/main/Projeto_Atividade04_diagramaDeClasses_LeoFraga_MatheusHidalgo.pdf
+
+***
+
+
+
     
